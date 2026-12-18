@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: bahia-em-chamas-coop
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
